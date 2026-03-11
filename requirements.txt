@@ -1,0 +1,3 @@
+alembic
+pytest
+psycopg2-binary
