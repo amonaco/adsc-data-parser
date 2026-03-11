@@ -43,6 +43,9 @@ coverage.xml
 .hypothesis/
 .pytest_cache/
 
+# Vim / Nvim swap files
+*.swp
+
 # Virtualenv
 venv/
 ENV/
